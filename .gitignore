@@ -1,0 +1,9 @@
+.DS_Store
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.modal.toml
+veriseti.jsonl
+bilge_imla_outputs*/
+bilge-imla-9b-lora/
