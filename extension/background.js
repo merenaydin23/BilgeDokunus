@@ -1,5 +1,5 @@
 const REMOTE_CONFIG_URL =
-  "https://raw.githubusercontent.com/EngineerEren/BilgeDokunus/main/config.json";
+  "https://raw.githubusercontent.com/merenaydin23/BilgeDokunus/main/config.json";
 
 const DEFAULT_SETTINGS = {
   enabled: true,
